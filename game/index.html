@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solmere Vale - Open World Adventure</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    overflow: hidden; background: #79b5e8;
+    font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  }
+  #gl, #hud {
+    position: fixed; inset: 0; display: block;
+  }
+  #hud { pointer-events: none; }
+  #fallback {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background: linear-gradient(#2e6fb7, #a8d4f0);
+    color: #ffffff; font-size: 22px; font-weight: 700;
+    text-align: center; padding: 32px; box-sizing: border-box;
+    text-shadow: 0 2px 8px rgba(0, 40, 70, 0.55);
+  }
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="hud"></canvas>
+<div id="fallback">Loading Solmere Vale...</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
